@@ -1,0 +1,452 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "NOK-.YYYY.-.MM.-.#####",
+ "creation": "2026-01-15 15:26:45.261634",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_2l77",
+  "header_section",
+  "production_date",
+  "column_break_7yq8",
+  "shift",
+  "machine_no",
+  "column_break_v0zd",
+  "operator_name",
+  "supervisor_name",
+  "part_details_section",
+  "part_customer_name",
+  "part_number",
+  "column_break_m3bt",
+  "part_color",
+  "mould_no",
+  "column_break_iqtz",
+  "available_cavity",
+  "used_cavity",
+  "material_details_section",
+  "usage_material_name",
+  "column_break_rkke",
+  "material_batch",
+  "column_break_n2fb",
+  "material_ratio",
+  "production_entries_section",
+  "production_entries",
+  "summary_totals_section",
+  "total_produced",
+  "total_ok",
+  "total_nok",
+  "nok_percentage",
+  "column_break_ihm4",
+  "total_short_fill",
+  "total_flash",
+  "total_burn_mark",
+  "total_color_change",
+  "column_break_1uv0",
+  "total_damage",
+  "total_fm",
+  "total_others",
+  "process_parameters_section",
+  "zone_1_temp",
+  "zone_2_temp",
+  "zone_3_temp",
+  "zone_4_temp",
+  "column_break_enis",
+  "injection_pressure",
+  "injection_flow",
+  "cooling_time",
+  "cycle_time",
+  "linked_documents_section",
+  "work_order",
+  "column_break_dipk",
+  "job_card",
+  "column_break_7aay",
+  "status",
+  "section_break_arvi",
+  "root_cause",
+  "root_cause_details",
+  "corrective_action",
+  "mold_correction_wo",
+  "breakdown_request",
+  "regrind_batch",
+  "stock_entry"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_2l77",
+   "fieldtype": "Section Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "header_section",
+   "fieldtype": "Data",
+   "label": "Header Section"
+  },
+  {
+   "fieldname": "production_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Production Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_7yq8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "I\nII"
+  },
+  {
+   "fieldname": "machine_no",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Machine No.",
+   "options": "Workstation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_v0zd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operator_name",
+   "fieldtype": "Link",
+   "label": "Operator Name",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "supervisor_name",
+   "fieldtype": "Link",
+   "label": "Supervisor Name",
+   "options": "Employee"
+  },
+  {
+   "bold": 1,
+   "fieldname": "part_details_section",
+   "fieldtype": "Section Break",
+   "label": "Part Details"
+  },
+  {
+   "fieldname": "part_customer_name",
+   "fieldtype": "Link",
+   "label": "Part/Customer Name",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "part_number",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Part Number",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_m3bt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "part_color",
+   "fieldtype": "Data",
+   "label": "Part Color"
+  },
+  {
+   "fieldname": "mould_no",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Tool No.",
+   "options": "Tool Master"
+  },
+  {
+   "fieldname": "column_break_iqtz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "available_cavity",
+   "fieldtype": "Int",
+   "label": "Available Cavity"
+  },
+  {
+   "fieldname": "used_cavity",
+   "fieldtype": "Int",
+   "label": "Used Cavity"
+  },
+  {
+   "bold": 1,
+   "fieldname": "material_details_section",
+   "fieldtype": "Section Break",
+   "label": "Material Details"
+  },
+  {
+   "fieldname": "usage_material_name",
+   "fieldtype": "Link",
+   "label": "Usage Material Name",
+   "options": "Item"
+  },
+  {
+   "fieldname": "column_break_rkke",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "material_batch",
+   "fieldtype": "Link",
+   "label": "Material Batch",
+   "options": "Batch"
+  },
+  {
+   "fieldname": "column_break_n2fb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "material_ratio",
+   "fieldtype": "Data",
+   "label": "Material Ratio"
+  },
+  {
+   "bold": 1,
+   "fieldname": "production_entries_section",
+   "fieldtype": "Section Break",
+   "label": "Production Entries"
+  },
+  {
+   "fieldname": "production_entries",
+   "fieldtype": "Table",
+   "label": "Production Time Entries",
+   "options": "NOK Production Entry"
+  },
+  {
+   "fieldname": "summary_totals_section",
+   "fieldtype": "Section Break",
+   "label": "Summary (Totals)"
+  },
+  {
+   "fieldname": "total_produced",
+   "fieldtype": "Int",
+   "label": "Total Produced",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_ok",
+   "fieldtype": "Int",
+   "label": "Total OK"
+  },
+  {
+   "fieldname": "total_nok",
+   "fieldtype": "Int",
+   "label": "Total NOK"
+  },
+  {
+   "fieldname": "nok_percentage",
+   "fieldtype": "Percent",
+   "label": "NOK %"
+  },
+  {
+   "fieldname": "column_break_ihm4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_short_fill",
+   "fieldtype": "Int",
+   "label": "Total Short Fill",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_flash",
+   "fieldtype": "Int",
+   "label": "Total Flash",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_burn_mark",
+   "fieldtype": "Int",
+   "label": "Total Burn Mark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_color_change",
+   "fieldtype": "Int",
+   "label": "Total Color Change",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1uv0",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_damage",
+   "fieldtype": "Int",
+   "label": "Total Damage",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_fm",
+   "fieldtype": "Int",
+   "label": "Total FM",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_others",
+   "fieldtype": "Int",
+   "label": "Total Others",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "process_parameters_section",
+   "fieldtype": "Section Break",
+   "label": "Process Parameters"
+  },
+  {
+   "fieldname": "zone_1_temp",
+   "fieldtype": "Float",
+   "label": "Zone 1 Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "zone_2_temp",
+   "fieldtype": "Float",
+   "label": "Zone 2 Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "zone_3_temp",
+   "fieldtype": "Float",
+   "label": "Zone 3 Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "zone_4_temp",
+   "fieldtype": "Float",
+   "label": "Zone 4 Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "column_break_enis",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "injection_pressure",
+   "fieldtype": "Float",
+   "label": "Injection Pressure"
+  },
+  {
+   "fieldname": "injection_flow",
+   "fieldtype": "Float",
+   "label": "Injection Flow"
+  },
+  {
+   "fieldname": "cooling_time",
+   "fieldtype": "Float",
+   "label": "Cooling Time (Sec)"
+  },
+  {
+   "fieldname": "cycle_time",
+   "fieldtype": "Float",
+   "label": "Cycle Time (Sec)"
+  },
+  {
+   "bold": 1,
+   "fieldname": "linked_documents_section",
+   "fieldtype": "Section Break",
+   "label": "Linked Documents"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "column_break_dipk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_card",
+   "fieldtype": "Link",
+   "label": "Job Card",
+   "options": "Job Card"
+  },
+  {
+   "fieldname": "column_break_7aay",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nSubmitted\nAction Required\nClosed"
+  },
+  {
+   "fieldname": "section_break_arvi",
+   "fieldtype": "Section Break",
+   "label": "Root Cause"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Select",
+   "label": "Root Cause",
+   "options": "Material\nTool\nProcess\nMachine\nOperator"
+  },
+  {
+   "fieldname": "root_cause_details",
+   "fieldtype": "Small Text",
+   "label": "Root Cause Details"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Small Text",
+   "label": "Corrective Action"
+  },
+  {
+   "fieldname": "mold_correction_wo",
+   "fieldtype": "Link",
+   "label": "Tool Correction WO",
+   "options": "Tool Correction Work Order"
+  },
+  {
+   "fieldname": "breakdown_request",
+   "fieldtype": "Link",
+   "label": "Machine Breakdown",
+   "options": "Machine Breakdown"
+  },
+  {
+   "fieldname": "regrind_batch",
+   "fieldtype": "Data",
+   "label": "Regrind Batch"
+  },
+  {
+   "fieldname": "stock_entry",
+   "fieldtype": "Link",
+   "label": "Stock Entry",
+   "options": "Stock Entry"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-29 09:04:03.500386",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "NOK Rejection Log",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

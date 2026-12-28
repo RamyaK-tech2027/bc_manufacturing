@@ -1,0 +1,139 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:PS-{product_name}-{year}-{month}",
+ "creation": "2026-01-17 18:02:05.537536",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_m5gt",
+  "basic_information_section",
+  "product_name",
+  "column_break_meha",
+  "month",
+  "column_break_phm8",
+  "year",
+  "shift_wise_production_section",
+  "shift_1_qty",
+  "shift_2_qty",
+  "column_break_xnbc",
+  "total_production",
+  "column_break_so63",
+  "shift_1_percentage",
+  "shift_2_percentage"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_m5gt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "basic_information_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "product_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Product Name",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_meha",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": " Month",
+   "options": "Jan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_phm8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Int",
+   "label": "Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "shift_wise_production_section",
+   "fieldtype": "Section Break",
+   "label": "Shift wise Production"
+  },
+  {
+   "default": "0",
+   "fieldname": "shift_1_qty",
+   "fieldtype": "Int",
+   "label": " Shift I Qty"
+  },
+  {
+   "default": "0",
+   "fieldname": "shift_2_qty",
+   "fieldtype": "Int",
+   "label": "Shift II Qty"
+  },
+  {
+   "fieldname": "column_break_xnbc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_production",
+   "fieldtype": "Int",
+   "label": " Total Production"
+  },
+  {
+   "fieldname": "column_break_so63",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift_1_percentage",
+   "fieldtype": "Percent",
+   "label": "Shift I % ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "shift_2_percentage",
+   "fieldtype": "Percent",
+   "label": "Shift II % ",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-18 04:20:11.506761",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Production Summary",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

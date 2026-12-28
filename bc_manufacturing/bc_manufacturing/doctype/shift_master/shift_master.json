@@ -1,0 +1,125 @@
+{
+ "actions": [],
+ "autoname": "field:shift_name",
+ "creation": "2026-02-24 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "shift_name",
+  "shift_code",
+  "column_break_1",
+  "start_time",
+  "end_time",
+  "status_section",
+  "is_active",
+  "is_night_shift",
+  "column_break_2",
+  "break_duration_mins",
+  "effective_hours"
+ ],
+ "fields": [
+  {
+   "fieldname": "shift_name",
+   "fieldtype": "Data",
+   "label": "Shift Name",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "e.g. Shift I, Shift II, General, Night"
+  },
+  {
+   "fieldname": "shift_code",
+   "fieldtype": "Data",
+   "label": "Shift Code",
+   "in_list_view": 1,
+   "description": "Short code e.g. S1, S2, GEN, NGT"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Time",
+   "label": "Start Time",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Time",
+   "label": "End Time",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "is_night_shift",
+   "fieldtype": "Check",
+   "label": "Is Night Shift",
+   "description": "Check if shift crosses midnight"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "break_duration_mins",
+   "fieldtype": "Int",
+   "label": "Break Duration (mins)",
+   "default": "30"
+  },
+  {
+   "fieldname": "effective_hours",
+   "fieldtype": "Float",
+   "label": "Effective Working Hours",
+   "read_only": 1,
+   "description": "Auto-calculated: (End - Start) - Break"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-02-24 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Shift Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Manufacturing Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Manufacturing User"
+  }
+ ],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

@@ -1,0 +1,187 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-12 13:47:19.748182",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_dgre",
+  "characteristic",
+  "requirement_text",
+  "observed_unit",
+  "observed_result",
+  "observation_notes",
+  "status",
+  "operator",
+  "min",
+  "max",
+  "allowed_values",
+  "mapping_and_audit_section",
+  "spec_row_id",
+  "quality_specification",
+  "aql",
+  "sample_size",
+  "characteristic_type",
+  "sop_ref",
+  "evaluation_section",
+  "is_pass",
+  "fail_reason",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_dgre",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "characteristic",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Characteristic",
+   "options": "Inspection Characteristic",
+   "reqd": 1
+  },
+  {
+   "fieldname": "requirement_text",
+   "fieldtype": "Small Text",
+   "label": "Requirement Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "observed_unit",
+   "fieldtype": "Data",
+   "label": "Observed Unit"
+  },
+  {
+   "fieldname": "observed_result",
+   "fieldtype": "Data",
+   "label": "Observed Result"
+  },
+  {
+   "fieldname": "observation_notes",
+   "fieldtype": "Small Text",
+   "label": "Observation Notes"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pass\nFail\nNA"
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Select",
+   "label": "Operator",
+   "options": "=\n>=\n<=\n>\n<\nbetween\nin\nnot in\ncontains\nnot contains\nvisual",
+   "read_only": 1
+  },
+  {
+   "fieldname": "min",
+   "fieldtype": "Float",
+   "label": "Min",
+   "read_only": 1
+  },
+  {
+   "fieldname": "max",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Max"
+  },
+  {
+   "fieldname": "allowed_values",
+   "fieldtype": "Small Text",
+   "label": "Allowed Values",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mapping_and_audit_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Mapping and Audit"
+  },
+  {
+   "fieldname": "spec_row_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Spec Row ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "quality_specification",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Quality Specification",
+   "options": "Quality Specification",
+   "read_only": 1
+  },
+  {
+   "fieldname": "aql",
+   "fieldtype": "Data",
+   "label": "AQL",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sample_size",
+   "fieldtype": "Int",
+   "label": "Sample Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "characteristic_type",
+   "fieldtype": "Select",
+   "label": "Characteristic Type",
+   "options": "Visual\nPhysical\nDocumentation\nMajor\nMinor\nCritical"
+  },
+  {
+   "fieldname": "sop_ref",
+   "fieldtype": "Data",
+   "label": "SOP Ref",
+   "read_only": 1
+  },
+  {
+   "fieldname": "evaluation_section",
+   "fieldtype": "Section Break",
+   "label": "Evaluation"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_pass",
+   "fieldtype": "Check",
+   "label": "Is Pass"
+  },
+  {
+   "fieldname": "fail_reason",
+   "fieldtype": "Small Text",
+   "label": "Fail Reason"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Inspection Characteristics",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-13 14:41:17.645341",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Inspection Characteristics",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,132 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-15 15:16:09.880006",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ndkx",
+  "start_time",
+  "end_time",
+  "starting_no",
+  "end_no",
+  "total_pieces",
+  "no_of_cavity",
+  "production_qty",
+  "ok_qty",
+  "nok_qty",
+  "short_fill",
+  "flash",
+  "burn_mark",
+  "color_change",
+  "damage",
+  "fm",
+  "others"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ndkx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Time",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Time",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "starting_no",
+   "fieldtype": "Int",
+   "label": "Starting No."
+  },
+  {
+   "fieldname": "end_no",
+   "fieldtype": "Int",
+   "label": "End No."
+  },
+  {
+   "fieldname": "total_pieces",
+   "fieldtype": "Int",
+   "label": "Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "no_of_cavity",
+   "fieldtype": "Int",
+   "label": "No. of Cavity"
+  },
+  {
+   "fieldname": "production_qty",
+   "fieldtype": "Int",
+   "label": "Prodn. Qty (Nos)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ok_qty",
+   "fieldtype": "Int",
+   "label": "OK (Nos)"
+  },
+  {
+   "fieldname": "nok_qty",
+   "fieldtype": "Int",
+   "label": "NOK (Nos)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "short_fill",
+   "fieldtype": "Int",
+   "label": "Short Fill"
+  },
+  {
+   "fieldname": "flash",
+   "fieldtype": "Int",
+   "label": "Flash"
+  },
+  {
+   "fieldname": "burn_mark",
+   "fieldtype": "Int",
+   "label": "Burn Mark"
+  },
+  {
+   "fieldname": "color_change",
+   "fieldtype": "Int",
+   "label": "Color Change"
+  },
+  {
+   "fieldname": "damage",
+   "fieldtype": "Int",
+   "label": "Damage"
+  },
+  {
+   "fieldname": "fm",
+   "fieldtype": "Int",
+   "label": "FM"
+  },
+  {
+   "fieldname": "others",
+   "fieldtype": "Int",
+   "label": "Others"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-15 15:25:37.564708",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "NOK Production Entry",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

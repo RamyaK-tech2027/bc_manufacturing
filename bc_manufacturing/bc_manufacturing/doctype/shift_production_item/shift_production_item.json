@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-17 18:27:41.563010",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_kzx8",
+  "product_name",
+  "production_qty",
+  "column_break_lsll",
+  "rejection_sf",
+  "rejection_fl",
+  "rejection_cc",
+  "rejection_da",
+  "column_break_36j5",
+  "total_rejection",
+  "net_qty"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_kzx8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "product_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Product",
+   "reqd": 1
+  },
+  {
+   "fieldname": "production_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Production Qty",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_lsll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejection_sf",
+   "fieldtype": "Int",
+   "label": "Rej. Short Fill"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejection_fl",
+   "fieldtype": "Int",
+   "label": "Rej. Flash"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejection_cc",
+   "fieldtype": "Int",
+   "label": "Rej. Color Change"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejection_da",
+   "fieldtype": "Int",
+   "label": "Rej. Damage"
+  },
+  {
+   "fieldname": "column_break_36j5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_rejection",
+   "fieldtype": "Int",
+   "label": "Total Rejection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_qty",
+   "fieldtype": "Int",
+   "label": "Net Qty",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-17 18:32:21.329635",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Shift Production Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

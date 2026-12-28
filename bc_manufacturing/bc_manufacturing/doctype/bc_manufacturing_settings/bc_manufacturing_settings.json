@@ -1,0 +1,235 @@
+{
+ "actions": [],
+ "creation": "2026-02-24 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_section",
+  "company",
+  "default_rejection_warehouse",
+  "column_break_gen1",
+  "default_fg_warehouse",
+  "default_scrap_warehouse",
+  "thresholds_section",
+  "high_rejection_threshold",
+  "low_stock_alert_qty",
+  "column_break_thr1",
+  "production_shortfall_threshold",
+  "telegram_section",
+  "enable_telegram_alerts",
+  "telegram_bot_token",
+  "column_break_tg1",
+  "telegram_chat_id",
+  "telegram_alert_types_section",
+  "alert_on_quality_rejection",
+  "alert_on_high_nok",
+  "alert_on_machine_breakdown",
+  "column_break_tga1",
+  "alert_on_low_stock",
+  "alert_on_production_shortfall",
+  "alert_on_po_submit",
+  "email_section",
+  "enable_email_alerts",
+  "email_recipients",
+  "column_break_em1",
+  "email_cc"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_section",
+   "fieldtype": "Section Break",
+   "label": "General Settings"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_rejection_warehouse",
+   "fieldtype": "Link",
+   "label": "Default Rejection Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "column_break_gen1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_fg_warehouse",
+   "fieldtype": "Link",
+   "label": "Default FG Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "default_scrap_warehouse",
+   "fieldtype": "Link",
+   "label": "Default Scrap Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "thresholds_section",
+   "fieldtype": "Section Break",
+   "label": "Alert Thresholds"
+  },
+  {
+   "fieldname": "high_rejection_threshold",
+   "fieldtype": "Percent",
+   "label": "High Rejection Threshold (%)",
+   "default": "5",
+   "description": "Alert when rejection rate exceeds this percentage"
+  },
+  {
+   "fieldname": "low_stock_alert_qty",
+   "fieldtype": "Float",
+   "label": "Low Stock Alert Qty",
+   "default": "100",
+   "description": "Alert when stock falls below this quantity"
+  },
+  {
+   "fieldname": "column_break_thr1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "production_shortfall_threshold",
+   "fieldtype": "Percent",
+   "label": "Production Shortfall Threshold (%)",
+   "default": "10",
+   "description": "Alert when actual production is below planned by this percentage"
+  },
+  {
+   "fieldname": "telegram_section",
+   "fieldtype": "Section Break",
+   "label": "Telegram Integration",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "enable_telegram_alerts",
+   "fieldtype": "Check",
+   "label": "Enable Telegram Alerts",
+   "default": "0"
+  },
+  {
+   "fieldname": "telegram_bot_token",
+   "fieldtype": "Password",
+   "label": "Telegram Bot Token",
+   "depends_on": "enable_telegram_alerts"
+  },
+  {
+   "fieldname": "column_break_tg1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "telegram_chat_id",
+   "fieldtype": "Data",
+   "label": "Telegram Chat ID",
+   "depends_on": "enable_telegram_alerts"
+  },
+  {
+   "fieldname": "telegram_alert_types_section",
+   "fieldtype": "Section Break",
+   "label": "Alert Types",
+   "depends_on": "enable_telegram_alerts"
+  },
+  {
+   "fieldname": "alert_on_quality_rejection",
+   "fieldtype": "Check",
+   "label": "Quality Inspection Rejected",
+   "default": "1"
+  },
+  {
+   "fieldname": "alert_on_high_nok",
+   "fieldtype": "Check",
+   "label": "High NOK Rejection",
+   "default": "1"
+  },
+  {
+   "fieldname": "alert_on_machine_breakdown",
+   "fieldtype": "Check",
+   "label": "Machine Breakdown",
+   "default": "1"
+  },
+  {
+   "fieldname": "column_break_tga1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alert_on_low_stock",
+   "fieldtype": "Check",
+   "label": "Low Stock Alert",
+   "default": "1"
+  },
+  {
+   "fieldname": "alert_on_production_shortfall",
+   "fieldtype": "Check",
+   "label": "Production Shortfall",
+   "default": "1"
+  },
+  {
+   "fieldname": "alert_on_po_submit",
+   "fieldtype": "Check",
+   "label": "Purchase Order Submit/Cancel",
+   "default": "1"
+  },
+  {
+   "fieldname": "email_section",
+   "fieldtype": "Section Break",
+   "label": "Email Alerts",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "enable_email_alerts",
+   "fieldtype": "Check",
+   "label": "Enable Email Alerts",
+   "default": "1"
+  },
+  {
+   "fieldname": "email_recipients",
+   "fieldtype": "Small Text",
+   "label": "Email Recipients",
+   "description": "Comma-separated email addresses",
+   "depends_on": "enable_email_alerts"
+  },
+  {
+   "fieldname": "column_break_em1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_cc",
+   "fieldtype": "Small Text",
+   "label": "CC",
+   "description": "Comma-separated email addresses for CC",
+   "depends_on": "enable_email_alerts"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-02-24 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "BC Manufacturing Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Manufacturing Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

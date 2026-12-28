@@ -1,0 +1,218 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "format:BD-{date}-{######}",
+ "creation": "2026-01-08 06:42:54.294223",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_8x8p",
+  "amended_from",
+  "machine",
+  "column_break_dgpq",
+  "machine_type",
+  "column_break_muf8",
+  "date",
+  "column_break_w9yn",
+  "shift",
+  "column_break_pxwu",
+  "maintenance_type",
+  "breakdown_time_section",
+  "from_time",
+  "from_time_ampm",
+  "column_break_8zv0",
+  "to_time",
+  "to_time_ampm",
+  "column_break_3u27",
+  "reason_for_breakdown",
+  "downtime_section",
+  "duration_minutes",
+  "column_break_mlfr",
+  "duration_hhmm",
+  "column_break_wleq",
+  "status",
+  "section_break_pjjc",
+  "related_work_orders"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_8x8p",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Machine Breakdown",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "machine",
+   "fieldtype": "Link",
+   "label": "Machine",
+   "options": "Workstation"
+  },
+  {
+   "fieldname": "column_break_dgpq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Injection Moulding",
+   "fieldname": "machine_type",
+   "fieldtype": "Select",
+   "label": "Machine Type",
+   "options": "Grinding\nInjection Moulding\nMixer"
+  },
+  {
+   "fieldname": "column_break_muf8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "column_break_w9yn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "I\nII"
+  },
+  {
+   "fieldname": "column_break_pxwu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "maintenance_type",
+   "fieldtype": "Select",
+   "label": "Maintenance Type",
+   "options": "Breakdown\nPreventive"
+  },
+  {
+   "bold": 1,
+   "fieldname": "breakdown_time_section",
+   "fieldtype": "Section Break",
+   "label": "Breakdown Time"
+  },
+  {
+   "fieldname": "from_time",
+   "fieldtype": "Datetime",
+   "label": "From Time"
+  },
+  {
+   "fieldname": "from_time_ampm",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "From Time (AM/PM)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_8zv0",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_time",
+   "fieldtype": "Datetime",
+   "label": "To Time"
+  },
+  {
+   "fieldname": "to_time_ampm",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "To Time (AM/PM)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_3u27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reason_for_breakdown",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Reason for Breakdown",
+   "options": "Breakdown Reasons",
+   "reqd": 1
+  },
+  {
+   "fieldname": "downtime_section",
+   "fieldtype": "Section Break",
+   "label": "Downtime"
+  },
+  {
+   "default": "0",
+   "fieldname": "duration_minutes",
+   "fieldtype": "Int",
+   "label": "Duration Minutes",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mlfr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "duration_hhmm",
+   "fieldtype": "Data",
+   "label": "Duration HHMM",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wleq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Create WO\nStart\nResolved\nClosed"
+  },
+  {
+   "fieldname": "section_break_pjjc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "related_work_orders",
+   "fieldtype": "Table",
+   "label": "Related Work Orders",
+   "options": "Breakdown Work Order Link"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-16 21:40:13.188736",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Machine Breakdown",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

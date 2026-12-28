@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-12 14:54:07.976127",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_qr2w",
+  "characteristic",
+  "requirement_text",
+  "operator",
+  "min",
+  "max",
+  "allowed_values",
+  "aql",
+  "sample_size"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_qr2w",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "characteristic",
+   "fieldtype": "Link",
+   "label": "Characteristic",
+   "options": "Inspection Characteristic"
+  },
+  {
+   "fieldname": "requirement_text",
+   "fieldtype": "Data",
+   "label": "Requirement Text"
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Select",
+   "label": "Operator",
+   "options": "\n=\n<=\n>=\nbetween\ncontains"
+  },
+  {
+   "fieldname": "min",
+   "fieldtype": "Float",
+   "label": "Min"
+  },
+  {
+   "fieldname": "max",
+   "fieldtype": "Float",
+   "label": "Max"
+  },
+  {
+   "fieldname": "allowed_values",
+   "fieldtype": "Small Text",
+   "label": "Allowed Values"
+  },
+  {
+   "fieldname": "aql",
+   "fieldtype": "Data",
+   "label": "AQL"
+  },
+  {
+   "fieldname": "sample_size",
+   "fieldtype": "Int",
+   "label": "Sample Size"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-13 17:45:48.834302",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Spec Rows",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

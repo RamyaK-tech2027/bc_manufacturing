@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-15 16:37:28.793978",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ls7v",
+  "inspection_parameter",
+  "requirement",
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5",
+  "c6",
+  "c7",
+  "c8",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ls7v",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "inspection_parameter",
+   "fieldtype": "Data",
+   "label": "Inspection Parameter"
+  },
+  {
+   "fieldname": "requirement",
+   "fieldtype": "Small Text",
+   "label": "Requirement"
+  },
+  {
+   "default": "0",
+   "fieldname": "c1",
+   "fieldtype": "Check",
+   "label": "C1"
+  },
+  {
+   "default": "0",
+   "fieldname": "c2",
+   "fieldtype": "Check",
+   "label": "C2"
+  },
+  {
+   "default": "0",
+   "fieldname": "c3",
+   "fieldtype": "Check",
+   "label": "C3"
+  },
+  {
+   "default": "0",
+   "fieldname": "c4",
+   "fieldtype": "Check",
+   "label": "C4"
+  },
+  {
+   "default": "0",
+   "fieldname": "c5",
+   "fieldtype": "Check",
+   "label": "C5"
+  },
+  {
+   "default": "0",
+   "fieldname": "c6",
+   "fieldtype": "Check",
+   "label": "C6"
+  },
+  {
+   "default": "0",
+   "fieldname": "c7",
+   "fieldtype": "Check",
+   "label": "C7"
+  },
+  {
+   "default": "0",
+   "fieldname": "c8",
+   "fieldtype": "Check",
+   "label": "C8"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "OK\nNok"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-15 16:40:34.126605",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "First Piece Inspection",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,222 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MCWO-.YYYY.-.#####",
+ "creation": "2026-01-15 16:48:55.491455",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ldtc",
+  "date",
+  "shift",
+  "mould",
+  "mould_size",
+  "mould_number",
+  "cavities_available",
+  "status",
+  "column_break_vpao",
+  "originator_name",
+  "originator_signature",
+  "mould_send_time",
+  "mould_receiver",
+  "problem_details_section",
+  "nature_of_problem",
+  "correction_details",
+  "handover_details_section",
+  "handover_datetime",
+  "handover_to",
+  "column_break_1kip",
+  "tool_room_incharge",
+  "production_incharge",
+  "linked_documents_section",
+  "nok_rejection_log",
+  "mould_travel_card",
+  "column_break_xxwl",
+  "maintenance_request",
+  "work_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ldtc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "I\nII"
+  },
+  {
+   "fieldname": "mould",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Tool",
+   "options": "Tool Master",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "mould.mould_size",
+   "fieldname": "mould_size",
+   "fieldtype": "Data",
+   "label": "Tool Size"
+  },
+  {
+   "fieldname": "mould_number",
+   "fieldtype": "Data",
+   "label": "Tool Number"
+  },
+  {
+   "fieldname": "cavities_available",
+   "fieldtype": "Int",
+   "label": "No. of Cavities Available"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nIn Progress\nCompleted\nClosed"
+  },
+  {
+   "fieldname": "column_break_vpao",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "originator_name",
+   "fieldtype": "Link",
+   "label": "Originator Name",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "originator_signature",
+   "fieldtype": "Signature",
+   "label": "Originator Signature"
+  },
+  {
+   "fieldname": "mould_send_time",
+   "fieldtype": "Datetime",
+   "label": "Tool Send Time"
+  },
+  {
+   "fieldname": "mould_receiver",
+   "fieldtype": "Link",
+   "label": "Tool Receiver Name",
+   "options": "Employee"
+  },
+  {
+   "bold": 1,
+   "fieldname": "problem_details_section",
+   "fieldtype": "Section Break",
+   "label": "Problem Details"
+  },
+  {
+   "fieldname": "nature_of_problem",
+   "fieldtype": "Small Text",
+   "label": "Nature of Problem in Tool/Cavities"
+  },
+  {
+   "fieldname": "correction_details",
+   "fieldtype": "Small Text",
+   "label": "Tool, Cavity Correction/Rectification Details"
+  },
+  {
+   "bold": 1,
+   "fieldname": "handover_details_section",
+   "fieldtype": "Section Break",
+   "label": "Handover Details"
+  },
+  {
+   "fieldname": "handover_datetime",
+   "fieldtype": "Datetime",
+   "label": "Tool, Cavity Hand-over Date & Shift"
+  },
+  {
+   "fieldname": "handover_to",
+   "fieldtype": "Link",
+   "label": "Tool, Cavity Hand-over to Whom",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "column_break_1kip",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tool_room_incharge",
+   "fieldtype": "Link",
+   "label": "Tool Room In-charge",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "production_incharge",
+   "fieldtype": "Link",
+   "label": "Production In-charge",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "linked_documents_section",
+   "fieldtype": "Section Break",
+   "label": "Linked Documents"
+  },
+  {
+   "fieldname": "nok_rejection_log",
+   "fieldtype": "Link",
+   "label": "NOK Rejection Log",
+   "options": "NOK Rejection Log"
+  },
+  {
+   "fieldname": "mould_travel_card",
+   "fieldtype": "Link",
+   "label": "Tool Travel Card",
+   "options": "Tool Travel Card"
+  },
+  {
+   "fieldname": "column_break_xxwl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "maintenance_request",
+   "fieldtype": "Link",
+   "label": "Asset Maintenance Log",
+   "options": "Asset Maintenance Log"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Production Work Order",
+   "options": "Work Order"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-01 10:02:37.203797",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Tool Correction Work Order",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

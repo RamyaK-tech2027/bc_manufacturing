@@ -1,0 +1,10 @@
+Copyright (c) 2026 Bharat Clouds Private Limited. All rights reserved.
+
+This software and its source code are the proprietary and confidential
+property of Bharat Clouds Private Limited. Use is permitted only under a
+valid written licence agreement with Bharat Clouds Private Limited.
+
+No part of this software may be copied, modified, distributed, sublicensed
+or used to create derivative works without prior written permission.
+
+Unauthorised use, reproduction or distribution is prohibited.

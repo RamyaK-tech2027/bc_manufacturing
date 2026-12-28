@@ -1,0 +1,168 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "REGRIND-.YYYY.-.#####",
+ "creation": "2026-01-31 09:59:49.595122",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_1rjd",
+  "amended_from",
+  "grinding_date",
+  "shift",
+  "machine_no",
+  "operator",
+  "part_color_code",
+  "source_material",
+  "material_section_section",
+  "runner_qty_kgs",
+  "regrind_item",
+  "lot_no",
+  "blade_changed_on",
+  "links_section_section",
+  "nok_rejection_log",
+  "stock_entry",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_1rjd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Regrind Batch",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "grinding_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Grinding Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Shift",
+   "options": "I\nII",
+   "reqd": 1
+  },
+  {
+   "fieldname": "machine_no",
+   "fieldtype": "Link",
+   "label": "Machine No.",
+   "options": "Workstation"
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Link",
+   "label": "Operator",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "part_color_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Part/Color Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "source_material",
+   "fieldtype": "Link",
+   "label": "Source Material",
+   "options": "Item"
+  },
+  {
+   "fieldname": "material_section_section",
+   "fieldtype": "Section Break",
+   "label": "Material Section "
+  },
+  {
+   "fieldname": "runner_qty_kgs",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Runner Qty (Kgs)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "regrind_item",
+   "fieldtype": "Link",
+   "label": "Regrind Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lot_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lot No."
+  },
+  {
+   "fieldname": "blade_changed_on",
+   "fieldtype": "Date",
+   "label": "Blade Changed On"
+  },
+  {
+   "fieldname": "links_section_section",
+   "fieldtype": "Section Break",
+   "label": "Links Section "
+  },
+  {
+   "fieldname": "nok_rejection_log",
+   "fieldtype": "Link",
+   "label": "NOK Rejection Log",
+   "options": "NOK Rejection Log"
+  },
+  {
+   "fieldname": "stock_entry",
+   "fieldtype": "Link",
+   "label": "Stock Entry",
+   "options": "Stock Entry"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nSubmitted\nCancelled"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-01-31 14:20:24.965596",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Regrind Batch",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

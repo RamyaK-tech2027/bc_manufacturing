@@ -1,0 +1,262 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "STI-FQA-.YYYY.-.#####",
+ "creation": "2026-01-15 17:04:46.173930",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "report_details_section",
+  "report_number",
+  "report_date",
+  "company",
+  "material_details_section",
+  "material",
+  "supplier",
+  "material_receipt_date",
+  "invoice_details",
+  "grn_details",
+  "quantity",
+  "quality_issue_section",
+  "issue_specification",
+  "issue_actual",
+  "affected_qty",
+  "issue_area",
+  "issue_area_details",
+  "issue_photo",
+  "references_section",
+  "quality_inspection",
+  "purchase_receipt",
+  "analysis_and_corrective_action_section",
+  "root_cause",
+  "corrective_action",
+  "responsibility",
+  "target_date",
+  "action_status",
+  "signatures_section",
+  "quality_incharge",
+  "qi_signature_date",
+  "supplier_response",
+  "supplier_response_date",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "report_details_section",
+   "fieldtype": "Section Break",
+   "label": "Report Details"
+  },
+  {
+   "fieldname": "report_number",
+   "fieldtype": "Data",
+   "label": "Report Number"
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "material_details_section",
+   "fieldtype": "Section Break",
+   "label": "Material Details"
+  },
+  {
+   "fieldname": "material",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Material/Grade Name",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "label": "Supplier Name",
+   "options": "Supplier",
+   "reqd": 1
+  },
+  {
+   "fieldname": "material_receipt_date",
+   "fieldtype": "Date",
+   "label": "Date of Material Receipt"
+  },
+  {
+   "fieldname": "invoice_details",
+   "fieldtype": "Data",
+   "label": "Bill/Invoice Number & Date"
+  },
+  {
+   "fieldname": "grn_details",
+   "fieldtype": "Data",
+   "label": "GRN Number & Date"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Data",
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "quality_issue_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Issue"
+  },
+  {
+   "fieldname": "issue_specification",
+   "fieldtype": "Small Text",
+   "label": " Description - Specification",
+   "reqd": 1
+  },
+  {
+   "fieldname": "issue_actual",
+   "fieldtype": "Small Text",
+   "label": "Description - Actual",
+   "reqd": 1
+  },
+  {
+   "fieldname": "affected_qty",
+   "fieldtype": "Data",
+   "label": "Quantity/No. of Bags Affected"
+  },
+  {
+   "fieldname": "issue_area",
+   "fieldtype": "Select",
+   "label": "Quality Issue Identified Area",
+   "options": "RM Inspection\nIn-Process\nFinal Inspection\nCustomer End",
+   "reqd": 1
+  },
+  {
+   "fieldname": "issue_area_details",
+   "fieldtype": "Data",
+   "label": "Issue Area Details"
+  },
+  {
+   "fieldname": "issue_photo",
+   "fieldtype": "Attach Image",
+   "label": "Quality Issue Photo"
+  },
+  {
+   "fieldname": "references_section",
+   "fieldtype": "Section Break",
+   "label": "References"
+  },
+  {
+   "fieldname": "quality_inspection",
+   "fieldtype": "Link",
+   "label": "Quality Inspection",
+   "options": "Quality Inspection"
+  },
+  {
+   "fieldname": "purchase_receipt",
+   "fieldtype": "Link",
+   "label": "Purchase Receipt",
+   "options": "Purchase Receipt"
+  },
+  {
+   "fieldname": "analysis_and_corrective_action_section",
+   "fieldtype": "Section Break",
+   "label": "Analysis And Corrective Action"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Text",
+   "label": " Root Cause (5 Why Analysis)"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Text",
+   "label": "Corrective Action"
+  },
+  {
+   "fieldname": "responsibility",
+   "fieldtype": "Link",
+   "label": "Responsibility",
+   "options": "User"
+  },
+  {
+   "fieldname": "target_date",
+   "fieldtype": "Date",
+   "label": "Target Date"
+  },
+  {
+   "fieldname": "action_status",
+   "fieldtype": "Select",
+   "label": "Action Status",
+   "options": "Open\nIn Progress\nClosed"
+  },
+  {
+   "fieldname": "signatures_section",
+   "fieldtype": "Section Break",
+   "label": "Signatures"
+  },
+  {
+   "fieldname": "quality_incharge",
+   "fieldtype": "Link",
+   "label": "Quality In-charge",
+   "options": "User"
+  },
+  {
+   "fieldname": "qi_signature_date",
+   "fieldtype": "Date",
+   "label": "Quality In-charge Signature Date"
+  },
+  {
+   "fieldname": "supplier_response",
+   "fieldtype": "Text",
+   "label": "Supplier Response"
+  },
+  {
+   "fieldname": "supplier_response_date",
+   "fieldtype": "Date",
+   "label": "Supplier Response Date"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Quality Alert Report",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-01-25 22:14:10.788549",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Quality Alert Report",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

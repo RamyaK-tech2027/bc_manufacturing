@@ -1,0 +1,133 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{mould_number}",
+ "creation": "2026-01-15 15:01:17.900277",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_7lui",
+  "mould_number",
+  "mould_name",
+  "mould_size",
+  "part_description",
+  "total_cavities",
+  "running_cavities",
+  "column_break_nckl",
+  "customer",
+  "item",
+  "item_name",
+  "mould_made_year",
+  "status",
+  "current_location"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_7lui",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "mould_number",
+   "fieldtype": "Data",
+   "label": "Tool Number"
+  },
+  {
+   "fieldname": "mould_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tool Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mould_size",
+   "fieldtype": "Select",
+   "label": "Tool Size",
+   "options": "55 MM\n65 MM"
+  },
+  {
+   "fieldname": "part_description",
+   "fieldtype": "Data",
+   "label": "Part Description"
+  },
+  {
+   "fieldname": "total_cavities",
+   "fieldtype": "Int",
+   "label": "Total Cavities Available"
+  },
+  {
+   "fieldname": "running_cavities",
+   "fieldtype": "Int",
+   "label": "Running Cavities"
+  },
+  {
+   "fieldname": "column_break_nckl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fetch_from": "item.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mould_made_year",
+   "fieldtype": "Data",
+   "label": "Tool Made Year"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nUnder Maintenance\nRetired"
+  },
+  {
+   "fieldname": "current_location",
+   "fieldtype": "Link",
+   "label": "Current Location",
+   "options": "Tool Location"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-01 15:54:17.275468",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Tool Master",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

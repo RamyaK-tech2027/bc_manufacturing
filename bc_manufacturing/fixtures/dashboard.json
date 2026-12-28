@@ -1,0 +1,485 @@
+[
+ {
+  "cards": [
+   {
+    "card": "Total Raw Material (Kg)",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Total Master Batch (Kg)",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Total Runner Recycled (Kg)",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Total Consumption Entries",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   }
+  ],
+  "chart_options": null,
+  "charts": [
+   {
+    "chart": "Material Usage by Machine",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Material Usage by Part (Top 15)",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Runner Recycling by Machine",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Shift-wise Consumption",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Material Type Breakdown",
+    "parent": "Material Consumption Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   }
+  ],
+  "dashboard_name": "Material Consumption Dashboard",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "is_default": 0,
+  "is_standard": 0,
+  "modified": "2026-01-16 16:18:47.763689",
+  "module": null,
+  "name": "Material Consumption Dashboard"
+ },
+ {
+  "cards": [
+   {
+    "card": "PS Total Production (YTD)",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "PS Unique Products",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "PS Shift I Total",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "PS Shift II Production",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   }
+  ],
+  "chart_options": null,
+  "charts": [
+   {
+    "chart": "Monthly Production Trend",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Shift I vs Shift II",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Top 10 Products",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Product Category Distribution",
+    "parent": "Production Summary Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   }
+  ],
+  "dashboard_name": "Production Summary Dashboard",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "is_default": 0,
+  "is_standard": 0,
+  "modified": "2026-01-18 05:16:14.036651",
+  "module": null,
+  "name": "Production Summary Dashboard"
+ },
+ {
+  "cards": [
+   {
+    "card": "Avg Total Score",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "SPM Total GRN",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "SPM Total Records",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "SPM Avg Acceptance",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   }
+  ],
+  "chart_options": null,
+  "charts": [
+   {
+    "chart": "SPM GRN by Supplier",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "SPM Monthly Score Trend",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "SPM Delivery Score Chart",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "SPM Total Score Chart",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "SPM Quality Score Chart",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "SPM Acceptance Rate Chart",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "SPM Monthly Trend Chart",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "SPM GRN Distribution Chart",
+    "parent": "Supplier Performance Monitoring Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   }
+  ],
+  "dashboard_name": "Supplier Performance Monitoring Dashboard",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "is_default": 0,
+  "is_standard": 0,
+  "modified": "2026-01-17 16:01:39.546987",
+  "module": null,
+  "name": "Supplier Performance Monitoring Dashboard"
+ },
+ {
+  "cards": [
+   {
+    "card": "Total Production",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Total NOK",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Total OK",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Average NOK %",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Short Fill",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Flash",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Burn Mark",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Color Change",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Machine No.4 NOK (Problem Machine)",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Short Fill (Main Issue)",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   }
+  ],
+  "chart_options": null,
+  "charts": [
+   {
+    "chart": "NOK Trend",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Daily Production vs NOK Trend",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "NOK by Machine",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "NOK by Shift",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "NOK Type Comparison",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Shift Performance Comparison",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "NOK Type Pareto",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Machine Rejection Rate",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Problem Parts Top 10",
+    "parent": "NOK Analysis Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   }
+  ],
+  "dashboard_name": "NOK Analysis Dashboard",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "is_default": 0,
+  "is_standard": 0,
+  "modified": "2026-01-23 05:27:31.678457",
+  "module": null,
+  "name": "NOK Analysis Dashboard"
+ },
+ {
+  "cards": [
+   {
+    "card": "Total Breakdowns",
+    "parent": "Machine BD",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Total Downtime (Hours)",
+    "parent": "Machine BD",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Longest Single Breakdown",
+    "parent": "Machine BD",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Avg Resolution Time (Mins)",
+    "parent": "Machine BD",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   }
+  ],
+  "chart_options": null,
+  "charts": [
+   {
+    "chart": "Breakdown Count Trend",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Monthly Breakdown Count",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Breakdown Count By Machines",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Breakdown Hours by Machine",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Top 10 Breakdown Reasons",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Top 10 Downtime by Reason",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Breakdowns by Shift",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Monthly Downtime Trend",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Slowest to Resolve (Avg Time in Mins)",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   },
+   {
+    "chart": "Fastest to Resolve",
+    "parent": "Machine BD",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Full"
+   }
+  ],
+  "dashboard_name": "Machine BD",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "is_default": 0,
+  "is_standard": 0,
+  "modified": "2026-01-17 09:25:08.632846",
+  "module": null,
+  "name": "Machine BD"
+ }
+]

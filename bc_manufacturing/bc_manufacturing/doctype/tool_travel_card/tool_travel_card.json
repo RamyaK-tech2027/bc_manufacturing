@@ -1,0 +1,273 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:MTC-.YYYY.-.#####",
+ "creation": "2026-01-15 16:00:33.303594",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_axzj",
+  "mould",
+  "mould_size",
+  "column_break_go2q",
+  "cavities_available",
+  "pickup_datetime",
+  "column_break_55u0",
+  "run_cavities",
+  "cavity_numbers",
+  "mould_drop_details_section",
+  "drop_datetime",
+  "machine_number",
+  "column_break_xmgu",
+  "mould_change_start",
+  "mould_change_end",
+  "column_break_zcgq",
+  "scheduled_quantity",
+  "mould_check_details_section",
+  "mould_size_punching",
+  "column_break_vm5v",
+  "required_clamp_availability",
+  "machine_accessories_check_section",
+  "machine_check",
+  "section_break_pfb4",
+  "process_check",
+  "first_piece_inspection_section",
+  "first_piece_inspection",
+  "permitted_to_run",
+  "final_approval_section",
+  "final_approval",
+  "column_break_il70",
+  "remarks",
+  "column_break_sn1x",
+  "production_incharge",
+  "quality_incharge",
+  "links_section",
+  "nok_rejection_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_axzj",
+   "fieldtype": "Section Break",
+   "label": "Tool Pickup Details"
+  },
+  {
+   "fieldname": "mould",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Tool",
+   "options": "Tool Master",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "mould.mould_size",
+   "fieldname": "mould_size",
+   "fieldtype": "Data",
+   "label": "Tool Size"
+  },
+  {
+   "fieldname": "column_break_go2q",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "mould.total_cavities",
+   "fieldname": "cavities_available",
+   "fieldtype": "Int",
+   "label": "Cavities Available"
+  },
+  {
+   "fieldname": "pickup_datetime",
+   "fieldtype": "Datetime",
+   "label": "Pickup Date & Time"
+  },
+  {
+   "fieldname": "column_break_55u0",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "run_cavities",
+   "fieldtype": "Int",
+   "label": "Run Cavities"
+  },
+  {
+   "fieldname": "cavity_numbers",
+   "fieldtype": "Data",
+   "label": "Cavity Numbers"
+  },
+  {
+   "fieldname": "mould_drop_details_section",
+   "fieldtype": "Section Break",
+   "label": "Tool Drop Details"
+  },
+  {
+   "fieldname": "drop_datetime",
+   "fieldtype": "Datetime",
+   "label": "Drop Date & Time"
+  },
+  {
+   "fieldname": "machine_number",
+   "fieldtype": "Link",
+   "label": "Machine Number",
+   "options": "Workstation"
+  },
+  {
+   "fieldname": "column_break_xmgu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mould_change_start",
+   "fieldtype": "Datetime",
+   "label": "Tool Change Start Time"
+  },
+  {
+   "fieldname": "mould_change_end",
+   "fieldtype": "Datetime",
+   "label": "Tool Change End Time"
+  },
+  {
+   "fieldname": "column_break_zcgq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "scheduled_quantity",
+   "fieldtype": "Int",
+   "label": "Scheduled Quantity (Nos)"
+  },
+  {
+   "fieldname": "mould_check_details_section",
+   "fieldtype": "Section Break",
+   "label": "Tool Check Details"
+  },
+  {
+   "fieldname": "mould_size_punching",
+   "fieldtype": "Select",
+   "label": "Tool Size, M.No Punching",
+   "options": "Yes\nNo"
+  },
+  {
+   "fieldname": "column_break_vm5v",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "required_clamp_availability",
+   "fieldtype": "Select",
+   "label": "Required Clamp Availability",
+   "options": "OK\nNok"
+  },
+  {
+   "bold": 1,
+   "fieldname": "machine_accessories_check_section",
+   "fieldtype": "Section Break",
+   "label": "Machine Accessories Check"
+  },
+  {
+   "fieldname": "machine_check",
+   "fieldtype": "Table",
+   "label": "Machine Accessories Check",
+   "options": "Machine Condition Check"
+  },
+  {
+   "fieldname": "section_break_pfb4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "process_check",
+   "fieldtype": "Table",
+   "label": "Process Parameter Check",
+   "options": "Process Parameter Check"
+  },
+  {
+   "fieldname": "first_piece_inspection_section",
+   "fieldtype": "Section Break",
+   "label": "First Piece Inspection"
+  },
+  {
+   "fieldname": "first_piece_inspection",
+   "fieldtype": "Table",
+   "label": "First Piece Inspection",
+   "options": "First Piece Inspection"
+  },
+  {
+   "fieldname": "permitted_to_run",
+   "fieldtype": "Select",
+   "label": "Permitted to Run",
+   "options": "Yes\nNo"
+  },
+  {
+   "fieldname": "final_approval_section",
+   "fieldtype": "Section Break",
+   "label": "Final Approval"
+  },
+  {
+   "fieldname": "final_approval",
+   "fieldtype": "Select",
+   "label": "Final Approval",
+   "options": "Yes\nNo"
+  },
+  {
+   "fieldname": "column_break_il70",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_sn1x",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "production_incharge",
+   "fieldtype": "Link",
+   "label": "Production In-Charge",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "quality_incharge",
+   "fieldtype": "Link",
+   "label": "Quality In-Charge",
+   "options": "Employee"
+  },
+  {
+   "bold": 1,
+   "fieldname": "links_section",
+   "fieldtype": "Section Break",
+   "label": "Links"
+  },
+  {
+   "fieldname": "nok_rejection_log",
+   "fieldtype": "Link",
+   "label": "NOK Rejection Log",
+   "options": "NOK Rejection Log"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-01 22:53:07.189178",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Tool Travel Card",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

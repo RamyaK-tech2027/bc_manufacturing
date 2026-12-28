@@ -1,0 +1,191 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:IMI-{inspection_date}-{######}",
+ "creation": "2026-01-12 13:34:20.188952",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_vofd",
+  "amended_from",
+  "material",
+  "supplier",
+  "date_of_material_receipt",
+  "batch",
+  "purchase_receipt",
+  "purchase_receipt_item",
+  "pr_item_line_no",
+  "column_break_thv3",
+  "report_number",
+  "inspection_date",
+  "grn_number_and_date",
+  "inspected_quantity",
+  "aql_standard",
+  "invoice_ref",
+  "sampling_details_section",
+  "sample_size",
+  "column_break_xre6",
+  "inspection_status",
+  "section_break_hwvn",
+  "inspection_characteristics",
+  "section_break_yjhk"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_vofd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Incoming Material Inspection",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "material",
+   "fieldtype": "Link",
+   "label": "Material Or Grade Name",
+   "options": "Item"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "label": "Supplier Name",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "date_of_material_receipt",
+   "fieldtype": "Data",
+   "label": "Date of Material Receipt"
+  },
+  {
+   "fieldname": "batch",
+   "fieldtype": "Link",
+   "label": "Batch",
+   "options": "Batch"
+  },
+  {
+   "fieldname": "purchase_receipt",
+   "fieldtype": "Link",
+   "label": "Purchase Receipt",
+   "options": "Purchase Receipt"
+  },
+  {
+   "fieldname": "purchase_receipt_item",
+   "fieldtype": "Link",
+   "label": "Purchase Receipt Item",
+   "options": "Purchase Receipt Item"
+  },
+  {
+   "fieldname": "pr_item_line_no",
+   "fieldtype": "Data",
+   "label": "Purchase Item Line No."
+  },
+  {
+   "fieldname": "column_break_thv3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_number",
+   "fieldtype": "Data",
+   "label": "Report Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Inspection Date"
+  },
+  {
+   "fieldname": "grn_number_and_date",
+   "fieldtype": "Data",
+   "label": "GRN Number and Date"
+  },
+  {
+   "fieldname": "inspected_quantity",
+   "fieldtype": "Data",
+   "label": "Inspected Quantity"
+  },
+  {
+   "fieldname": "aql_standard",
+   "fieldtype": "Data",
+   "label": "AQL"
+  },
+  {
+   "fieldname": "invoice_ref",
+   "fieldtype": "Small Text",
+   "label": "Invoice Or Challan or Bill No. and Date"
+  },
+  {
+   "bold": 1,
+   "fieldname": "sampling_details_section",
+   "fieldtype": "Section Break",
+   "label": "Sampling Details"
+  },
+  {
+   "fieldname": "sample_size",
+   "fieldtype": "Data",
+   "label": "Number of Samples Selection"
+  },
+  {
+   "fieldname": "column_break_xre6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "inspection_status",
+   "fieldtype": "Select",
+   "label": "Inspection Status",
+   "options": "Accepted\nConditional Accepted\nRejected"
+  },
+  {
+   "fieldname": "section_break_hwvn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "inspection_characteristics",
+   "fieldtype": "Table",
+   "label": "Inspection Characteristics",
+   "options": "Inspection Characteristics"
+  },
+  {
+   "fieldname": "section_break_yjhk",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-01-13 18:37:13.671420",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Incoming Material Inspection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

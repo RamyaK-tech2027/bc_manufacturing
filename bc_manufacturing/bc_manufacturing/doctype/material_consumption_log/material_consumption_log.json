@@ -1,0 +1,245 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:MCL-{date}-{######}",
+ "creation": "2026-01-10 07:29:19.717619",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_b4ai",
+  "amended_from",
+  "machine",
+  "production_item",
+  "column_break_ihnw",
+  "date",
+  "work_order",
+  "column_break_tsmc",
+  "shift",
+  "source",
+  "section_break_hnlg",
+  "raw_material_item",
+  "column_break_t9xw",
+  "raw_material_weight",
+  "column_break_kzks",
+  "batch_lot_no",
+  "material_color",
+  "section_break_dump",
+  "master_batch_color",
+  "column_break_a6xy",
+  "master_batch_weight",
+  "column_break_id58",
+  "master_batch_lot_no",
+  "runner_section",
+  "runner_weight",
+  "column_break_goet",
+  "runner_lot_no",
+  "section_break_bdhn",
+  "total_material_used",
+  "column_break_d575",
+  "nok_rejection_log",
+  "section_break_h4cq",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_b4ai",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Material Consumption Log",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "machine",
+   "fieldtype": "Link",
+   "label": "Machine",
+   "options": "Workstation"
+  },
+  {
+   "fieldname": "production_item",
+   "fieldtype": "Link",
+   "label": "Production Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "column_break_ihnw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "column_break_tsmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "I\nII\nIII"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Select",
+   "label": "Source",
+   "options": "Manufacture\nGrinding\nScrap Receipt"
+  },
+  {
+   "bold": 1,
+   "fieldname": "section_break_hnlg",
+   "fieldtype": "Section Break",
+   "label": "Material - PP/HD"
+  },
+  {
+   "fieldname": "raw_material_item",
+   "fieldtype": "Link",
+   "label": "Raw Material Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "column_break_t9xw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "raw_material_weight",
+   "fieldtype": "Float",
+   "label": "Raw Material Weight (Kg)"
+  },
+  {
+   "fieldname": "column_break_kzks",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "batch_lot_no",
+   "fieldtype": "Data",
+   "label": "Batch Lot No"
+  },
+  {
+   "fieldname": "material_color",
+   "fieldtype": "Data",
+   "label": "Material Color"
+  },
+  {
+   "fieldname": "section_break_dump",
+   "fieldtype": "Section Break",
+   "label": "Master Batch"
+  },
+  {
+   "fieldname": "master_batch_color",
+   "fieldtype": "Link",
+   "label": "Master Batch Color",
+   "options": "Item"
+  },
+  {
+   "fieldname": "column_break_a6xy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "master_batch_weight",
+   "fieldtype": "Float",
+   "label": "Master Batch Weight (Kg)"
+  },
+  {
+   "fieldname": "column_break_id58",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "master_batch_lot_no",
+   "fieldtype": "Data",
+   "label": "Master Batch Lot No"
+  },
+  {
+   "fieldname": "runner_section",
+   "fieldtype": "Section Break",
+   "label": "Runner"
+  },
+  {
+   "fieldname": "runner_weight",
+   "fieldtype": "Float",
+   "label": "Runner Weight (Kg)"
+  },
+  {
+   "fieldname": "column_break_goet",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "runner_lot_no",
+   "fieldtype": "Data",
+   "label": "Runner Lot No"
+  },
+  {
+   "fieldname": "section_break_bdhn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_material_used",
+   "fieldtype": "Float",
+   "label": "Total Material Used (Kg)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_d575",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nok_rejection_log",
+   "fieldtype": "Link",
+   "label": "NOK Rejection Log",
+   "options": "NOK Rejection Log"
+  },
+  {
+   "fieldname": "section_break_h4cq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-16 15:35:22.323530",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Material Consumption Log",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

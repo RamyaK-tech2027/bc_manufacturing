@@ -1,0 +1,644 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:SPM-{supplier_name}-{year}-{month}",
+ "creation": "2026-01-10 18:50:54.086135",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_kaow",
+  "amended_from",
+  "supplier_name",
+  "column_break_ayqw",
+  "material_name",
+  "column_break_fd7i",
+  "month",
+  "column_break_hd6i",
+  "year",
+  "section_break_0mga",
+  "delivery_rows",
+  "section_break_ty2n",
+  "grn_received_green",
+  "column_break_uqmc",
+  "grn_received_black",
+  "column_break_mywf",
+  "grn_received_blue",
+  "column_break_kjc4",
+  "grn_received_white",
+  "column_break_xajg",
+  "grn_received_gray",
+  "column_break_rzoy",
+  "grn_received_red",
+  "section_break_8m14",
+  "total_grn_received",
+  "column_break_rqll",
+  "accepted_lots",
+  "column_break_nqzr",
+  "conditionally_accepted_lots",
+  "column_break_iohx",
+  "rejected_lots",
+  "section_break_wp2z",
+  "acceptance_percentage",
+  "column_break_iw3c",
+  "rejection_percentage",
+  "section_break_eoau",
+  "order_qty_green",
+  "order_qty_black",
+  "order_qty_blue",
+  "order_qty_white",
+  "order_qty_gray",
+  "order_qty_red",
+  "column_break_ykxb",
+  "delivered_qty_green",
+  "delivered_qty_black",
+  "delivered_qty_blue",
+  "delivered_qty_white",
+  "delivered_qty_gray",
+  "delivered_qty_red",
+  "column_break_cmde",
+  "pending_qty_green",
+  "pending_qty_black",
+  "pending_qty_blue",
+  "pending_qty_white",
+  "pending_qty_gray",
+  "pending_qty_red",
+  "column_break_ywcp",
+  "delivery_percentage_green",
+  "delivery_percentage_black",
+  "delivery_percentage_blue",
+  "delivery_percentage_white",
+  "delivery_percentage_gray",
+  "delivery_percentage_red",
+  "weights_section",
+  "quality_weight",
+  "column_break_chs7",
+  "delivery_weight",
+  "column_break_z7ld",
+  "service_weight",
+  "cumulative_delivery_section",
+  "cum_order_qty",
+  "column_break_adwz",
+  "cum_delivered_qty",
+  "column_break_mqdb",
+  "cum_pending_qty",
+  "column_break_voxr",
+  "cum_delivered_pct_100",
+  "column_break_pp1f",
+  "delivery_score_20",
+  "quality_section",
+  "lots_received",
+  "column_break_llfn",
+  "lots_inspected",
+  "column_break_dniv",
+  "lots_ok",
+  "column_break_b6oz",
+  "lots_nok",
+  "column_break_syqg",
+  "quality_ok_pct",
+  "column_break_nb4o",
+  "quality_score_70",
+  "service_section",
+  "service_pct",
+  "column_break_yklh",
+  "service_score_10",
+  "final_section",
+  "total_score"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_kaow",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Supplier Performance Monitoring",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "supplier_name",
+   "fieldtype": "Link",
+   "label": "Supplier Name",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "column_break_ayqw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "material_name",
+   "fieldtype": "Link",
+   "label": "Material Name",
+   "options": "Item"
+  },
+  {
+   "fieldname": "column_break_fd7i",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "Jan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec"
+  },
+  {
+   "fieldname": "column_break_hd6i",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Int",
+   "label": "Year"
+  },
+  {
+   "fieldname": "section_break_0mga",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "delivery_rows",
+   "fieldtype": "Table",
+   "label": "Delivery Rows",
+   "options": "SPM Delivery by Color"
+  },
+  {
+   "bold": 1,
+   "fieldname": "section_break_ty2n",
+   "fieldtype": "Section Break",
+   "label": "Quality Metrics"
+  },
+  {
+   "fieldname": "grn_received_green",
+   "fieldtype": "Int",
+   "label": "GRN Received (Green)"
+  },
+  {
+   "fieldname": "column_break_uqmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grn_received_black",
+   "fieldtype": "Int",
+   "label": "GRN Received (Black)"
+  },
+  {
+   "fieldname": "column_break_mywf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grn_received_blue",
+   "fieldtype": "Int",
+   "label": "GRN Received (Blue)"
+  },
+  {
+   "fieldname": "column_break_kjc4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grn_received_white",
+   "fieldtype": "Int",
+   "label": "GRN Received (White)"
+  },
+  {
+   "fieldname": "column_break_xajg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grn_received_gray",
+   "fieldtype": "Int",
+   "label": "GRN Received (Gray)"
+  },
+  {
+   "fieldname": "column_break_rzoy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grn_received_red",
+   "fieldtype": "Int",
+   "label": "GRN Received (Red)"
+  },
+  {
+   "fieldname": "section_break_8m14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_grn_received",
+   "fieldtype": "Int",
+   "label": "Total GRN Received",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rqll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "accepted_lots",
+   "fieldtype": "Int",
+   "label": "Accepted Lots"
+  },
+  {
+   "fieldname": "column_break_nqzr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "conditionally_accepted_lots",
+   "fieldtype": "Int",
+   "label": "Cond Accepted Lots"
+  },
+  {
+   "fieldname": "column_break_iohx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rejected_lots",
+   "fieldtype": "Int",
+   "label": "Rejected Lots"
+  },
+  {
+   "fieldname": "section_break_wp2z",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "acceptance_percentage",
+   "fieldtype": "Float",
+   "label": "Acceptance %",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_iw3c",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejection_percentage",
+   "fieldtype": "Float",
+   "label": "Rejection %",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "section_break_eoau",
+   "fieldtype": "Section Break",
+   "label": "Delivery Metrics"
+  },
+  {
+   "fieldname": "order_qty_green",
+   "fieldtype": "Int",
+   "label": "Order Qty (Green)"
+  },
+  {
+   "fieldname": "order_qty_black",
+   "fieldtype": "Int",
+   "label": "Order Qty (Black)"
+  },
+  {
+   "fieldname": "order_qty_blue",
+   "fieldtype": "Int",
+   "label": "Order Qty (Blue)"
+  },
+  {
+   "fieldname": "order_qty_white",
+   "fieldtype": "Int",
+   "label": "Order Qty (White)"
+  },
+  {
+   "fieldname": "order_qty_gray",
+   "fieldtype": "Int",
+   "label": "Order Qty (Gray)"
+  },
+  {
+   "fieldname": "order_qty_red",
+   "fieldtype": "Int",
+   "label": "Order Qty (Red)"
+  },
+  {
+   "fieldname": "column_break_ykxb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delivered_qty_green",
+   "fieldtype": "Int",
+   "label": "Delivered Qty (Green)"
+  },
+  {
+   "fieldname": "delivered_qty_black",
+   "fieldtype": "Int",
+   "label": "Delivered Qty (Black)"
+  },
+  {
+   "fieldname": "delivered_qty_blue",
+   "fieldtype": "Int",
+   "label": "Delivered Qty (Blue)"
+  },
+  {
+   "fieldname": "delivered_qty_white",
+   "fieldtype": "Int",
+   "label": "Delivered Qty (White)"
+  },
+  {
+   "fieldname": "delivered_qty_gray",
+   "fieldtype": "Int",
+   "label": "Delivered Qty (Gray)"
+  },
+  {
+   "fieldname": "delivered_qty_red",
+   "fieldtype": "Int",
+   "label": "Delivered Qty (Red)"
+  },
+  {
+   "fieldname": "column_break_cmde",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pending_qty_green",
+   "fieldtype": "Int",
+   "label": "Pending Qty (Green)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "pending_qty_black",
+   "fieldtype": "Int",
+   "label": "Pending Qty (Black)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "pending_qty_blue",
+   "fieldtype": "Int",
+   "label": "Pending Qty (Blue)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "pending_qty_white",
+   "fieldtype": "Int",
+   "label": "Pending Qty (White)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "pending_qty_gray",
+   "fieldtype": "Int",
+   "label": "Pending Qty (Gray)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "pending_qty_red",
+   "fieldtype": "Int",
+   "label": "Pending Qty (Red)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ywcp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "delivery_percentage_green",
+   "fieldtype": "Float",
+   "label": "Delivery % (Green)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delivery_percentage_black",
+   "fieldtype": "Float",
+   "label": "Delivery % (Black)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delivery_percentage_blue",
+   "fieldtype": "Float",
+   "label": "Delivery % (Blue)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delivery_percentage_white",
+   "fieldtype": "Float",
+   "label": "Delivery % (White)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delivery_percentage_gray",
+   "fieldtype": "Float",
+   "label": "Delivery % (Gray)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delivery_percentage_red",
+   "fieldtype": "Float",
+   "label": "Delivery % (Red)",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "weights_section",
+   "fieldtype": "Section Break",
+   "label": "Weights"
+  },
+  {
+   "default": "70",
+   "fieldname": "quality_weight",
+   "fieldtype": "Percent",
+   "label": "Quality Weight"
+  },
+  {
+   "fieldname": "column_break_chs7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "20",
+   "fieldname": "delivery_weight",
+   "fieldtype": "Percent",
+   "label": "Delivery Weight"
+  },
+  {
+   "fieldname": "column_break_z7ld",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10",
+   "fieldname": "service_weight",
+   "fieldtype": "Percent",
+   "label": "Service Weight"
+  },
+  {
+   "bold": 1,
+   "fieldname": "cumulative_delivery_section",
+   "fieldtype": "Section Break",
+   "label": "Cumulative Delivery"
+  },
+  {
+   "fieldname": "cum_order_qty",
+   "fieldtype": "Float",
+   "label": "Cum Order Qty"
+  },
+  {
+   "fieldname": "column_break_adwz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cum_delivered_qty",
+   "fieldtype": "Float",
+   "label": "Cum Delivered Qty"
+  },
+  {
+   "fieldname": "column_break_mqdb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cum_pending_qty",
+   "fieldtype": "Float",
+   "label": "Cum Pending Qty"
+  },
+  {
+   "fieldname": "column_break_voxr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cum_delivered_pct_100",
+   "fieldtype": "Float",
+   "label": "Cum Delivered Pct 100"
+  },
+  {
+   "fieldname": "column_break_pp1f",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delivery_score_20",
+   "fieldtype": "Float",
+   "label": "Delivery Score 20"
+  },
+  {
+   "bold": 1,
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality"
+  },
+  {
+   "fieldname": "lots_received",
+   "fieldtype": "Int",
+   "label": "Lots Received"
+  },
+  {
+   "fieldname": "column_break_llfn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lots_inspected",
+   "fieldtype": "Int",
+   "label": "Lots Inspected"
+  },
+  {
+   "fieldname": "column_break_dniv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lots_ok",
+   "fieldtype": "Int",
+   "label": "Lots OK"
+  },
+  {
+   "fieldname": "column_break_b6oz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lots_nok",
+   "fieldtype": "Int",
+   "label": "Lots NOK"
+  },
+  {
+   "fieldname": "column_break_syqg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quality_ok_pct",
+   "fieldtype": "Float",
+   "label": "Quality OK Pct",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nb4o",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quality_score_70",
+   "fieldtype": "Float",
+   "label": "Quality Score 70"
+  },
+  {
+   "bold": 1,
+   "fieldname": "service_section",
+   "fieldtype": "Section Break",
+   "label": "Service"
+  },
+  {
+   "fieldname": "service_pct",
+   "fieldtype": "Float",
+   "label": "Service Pct"
+  },
+  {
+   "fieldname": "column_break_yklh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_score_10",
+   "fieldtype": "Float",
+   "label": "Service Score 10"
+  },
+  {
+   "fieldname": "final_section",
+   "fieldtype": "Section Break",
+   "label": "Final"
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_score",
+   "fieldtype": "Float",
+   "label": "Total Score",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-18 07:36:06.402616",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Supplier Performance Monitoring",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

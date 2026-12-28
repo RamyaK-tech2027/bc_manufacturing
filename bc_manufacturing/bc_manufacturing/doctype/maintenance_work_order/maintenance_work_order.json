@@ -1,0 +1,276 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{machine}-{maintenance_type}-{####}",
+ "creation": "2026-01-09 06:44:06.433348",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_o5c7",
+  "image_logo",
+  "column_break_ayjq",
+  "section_break_davy",
+  "amended_from",
+  "machine",
+  "column_break_ob8w",
+  "machine_name",
+  "column_break_2tz5",
+  "date_of_maintenance",
+  "column_break_v64y",
+  "machine_type",
+  "section_break_4lom",
+  "maintenance_type",
+  "section_break_wgjq",
+  "status",
+  "column_break_rysd",
+  "breakdown_reference",
+  "section_break_vnq6",
+  "planned_actions",
+  "section_break_pdzg",
+  "required_time",
+  "column_break_mhjw",
+  "actual_from_time",
+  "column_break_fbls",
+  "actual_to_time",
+  "section_break_27nz",
+  "responsible_personss_and_attended_names",
+  "section_break_xsxw",
+  "parts_requirements_details",
+  "section_break_kcku",
+  "checkpoints",
+  "reason",
+  "root_cause_analysis",
+  "corrective_actions_with_responsibility_and_target_dates",
+  "section_break_y9hu",
+  "production_in_charge_signature",
+  "column_break_hesd",
+  "maintenance_in_charge_signature"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_o5c7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "image_logo",
+   "fieldtype": "HTML",
+   "label": "Image Logo",
+   "options": "\n<div style=\"display:flex; align-items:center; margin-bottom:15px;\">\n    <img src=\"/private/files/ST Industries Logo.png\" style=\"height:50px; margin-right:15px;\">\n    <h2 style=\"margin:0;\">Preventive/Break Down Maintenance Work Order</h2>\n</div>\n\n"
+  },
+  {
+   "fieldname": "column_break_ayjq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_davy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Maintenance Work Order",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "machine",
+   "fieldtype": "Link",
+   "label": "Machine Code",
+   "options": "Workstation"
+  },
+  {
+   "fieldname": "column_break_ob8w",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "machine_name",
+   "fieldtype": "Select",
+   "label": "Machine Name",
+   "options": "Machine No:01\nMachine No:02\nMachine No:03\nMachine No:04\nMachine No:05\nMachine No:06"
+  },
+  {
+   "fieldname": "column_break_2tz5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date_of_maintenance",
+   "fieldtype": "Date",
+   "label": "Date of Maintenance"
+  },
+  {
+   "fieldname": "column_break_v64y",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "machine_type",
+   "fieldtype": "Select",
+   "label": "Machine Type",
+   "options": "\nGrinding\nInjection Moulding\nMixer"
+  },
+  {
+   "fieldname": "section_break_4lom",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "maintenance_type",
+   "fieldtype": "Select",
+   "label": "Maintenance Type",
+   "options": "Breakdown\nPreventive"
+  },
+  {
+   "fieldname": "section_break_wgjq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nIn Progress\nCompleted\nVerified"
+  },
+  {
+   "fieldname": "column_break_rysd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "breakdown_reference",
+   "fieldtype": "Link",
+   "label": "Breakdown Reference",
+   "options": "Machine Breakdown"
+  },
+  {
+   "fieldname": "section_break_vnq6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "planned_actions",
+   "fieldtype": "Small Text",
+   "label": "Planned Actions"
+  },
+  {
+   "fieldname": "section_break_pdzg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "required_time",
+   "fieldtype": "Duration",
+   "label": "Required Time"
+  },
+  {
+   "fieldname": "column_break_mhjw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_from_time",
+   "fieldtype": "Datetime",
+   "label": "Actual From Time"
+  },
+  {
+   "fieldname": "column_break_fbls",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_to_time",
+   "fieldtype": "Datetime",
+   "label": "Actual To Time"
+  },
+  {
+   "fieldname": "section_break_27nz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "responsible_personss_and_attended_names",
+   "fieldtype": "Table",
+   "label": "Responsible Persons(s) And Attended Names",
+   "options": "Responsible Person And Attended"
+  },
+  {
+   "fieldname": "section_break_xsxw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "parts_requirements_details",
+   "fieldtype": "Table",
+   "label": "Parts Requirements Details",
+   "options": "Parts Or Assembly Details Table"
+  },
+  {
+   "fieldname": "section_break_kcku",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "checkpoints",
+   "fieldtype": "Table",
+   "label": "Checkpoints",
+   "options": "Checkpoints Table"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "Actions Taken, Parts Replaced during Breakdown"
+  },
+  {
+   "fieldname": "root_cause_analysis",
+   "fieldtype": "Small Text",
+   "label": "Root Cause Analysis for Breakdown Or Parts Replacement"
+  },
+  {
+   "fieldname": "corrective_actions_with_responsibility_and_target_dates",
+   "fieldtype": "Table",
+   "label": "Corrective Actions With Responsibility and Target Dates",
+   "options": "Corrective Actions"
+  },
+  {
+   "fieldname": "section_break_y9hu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "production_in_charge_signature",
+   "fieldtype": "Attach",
+   "label": "Production In Charge Signature"
+  },
+  {
+   "fieldname": "column_break_hesd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "maintenance_in_charge_signature",
+   "fieldtype": "Attach",
+   "label": "Maintenance In Charge Signature"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-01-16 19:16:25.688070",
+ "modified_by": "Administrator",
+ "module": "BC Manufacturing",
+ "name": "Maintenance Work Order",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
